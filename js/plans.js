@@ -65,7 +65,7 @@ onAuthStateChanged(auth, async user => {
     selected = { id: plan.id, amount: plan.id === "starter" ? 499 : 999 };
     $("payTitle").textContent = `Pay ₹${selected.amount} for ${plan.name} (30 days)`;
     $("payQr").src = `images/upi-${plan.id}.png`;
-    $("payLink").href = `upi://pay?pa=7338789676@fam&pn=FoodBridge&am=${selected.amount}&cu=INR&tn=FoodBridge%20Pro%20${plan.id}`;
+    $("payLink").href = `upi://pay?pa=moneshgaudaam@okaxis&pn=FoodBridge&am=${selected.amount}&cu=INR&tn=FoodBridge%20Pro%20${plan.id}`;
     $("payBox").classList.remove("hidden");
     $("payBox").scrollIntoView();
   }
